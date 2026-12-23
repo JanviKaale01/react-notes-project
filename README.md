@@ -47,8 +47,6 @@ A simple and user-friendly Notes App built using React.
 
 ## 👩‍💻 Author
 
-Your Name
-
 Janvi Kale
 
 ⭐ If you like this project, consider giving it a star!
