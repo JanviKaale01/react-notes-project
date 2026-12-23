@@ -2,6 +2,10 @@
 
 A simple and user-friendly Notes App built using React.
 
+## 📸 Project Screenshot
+
+![React Notes App](./public/Screenshot%202026-12-23%20204518.png)
+
 ## 🚀 Features
 
 - Add new notes
@@ -14,11 +18,6 @@ A simple and user-friendly Notes App built using React.
 - JavaScript
 - Tailwind CSS
 - HTML
-
-## 📸 Screenshots
-
-### Home Page
-![Notes App Screenshot](./screenshots/home.png)
 
 ## ⚙️ Installation and Setup
 
